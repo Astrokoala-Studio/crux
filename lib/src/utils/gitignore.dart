@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 //
 // Minimal `.gitignore` parser & matcher for the in-process file
 // walker. Doesn't try to be exhaustive — just handles the subset

@@ -45,6 +45,6 @@ include generated files, credentials, private data, or unrelated formatting
 changes.
 
 By contributing, you agree that your contributions are licensed under the
-project's [MIT License](LICENSE).
+project's [MITNC-1.0 License](LICENSE).
 
 All contributors must follow the [Code of Conduct](CODE_OF_CONDUCT.md).
